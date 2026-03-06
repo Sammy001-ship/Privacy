@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lopay – Privacy Policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #faf7f2;
+      --warm-white: #fffef9;
+      --teal: #0d8c7a;
+      --teal-light: #e6f5f2;
+      --teal-mid: #b3dfd8;
+      --teal-dark: #075e51;
+      --amber: #f5a623;
+      --amber-light: #fff8ec;
+      --coral: #e8604c;
+      --ink: #1a1a2e;
+      --ink-soft: #3d3d56;
+      --muted: #7a7a95;
+      --border: #e2ddd6;
+      --shadow: rgba(13, 140, 122, 0.12);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal) 60%, #1aad96 100%);
+      color: #fff;
+      padding: 72px 0 56px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='30' r='28'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+      opacity: 0.4;
+    }
+    header::after {
+      content: '';
+      position: absolute;
+      bottom: -2px; left: 0; right: 0;
+      height: 60px;
+      background: var(--cream);
+      clip-path: ellipse(55% 100% at 50% 100%);
+    }
+    .logo-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .logo-icon {
+      width: 52px; height: 52px;
+      background: rgba(255,255,255,0.2);
+      border: 2px solid rgba(255,255,255,0.4);
+      border-radius: 16px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px;
+      backdrop-filter: blur(4px);
+    }
+    .logo-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .logo-name span { color: var(--amber); }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.6rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 14px;
+      position: relative;
+    }
+    header p.subtitle {
+      font-size: 1.05rem;
+      opacity: 0.85;
+      max-width: 560px;
+      margin: 0 auto 24px;
+      position: relative;
+    }
+    .date-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 999px;
+      padding: 6px 20px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      position: relative;
+    }
+
+    /* ── LAYOUT ── */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 48px;
+      align-items: start;
+      padding-top: 56px;
+      padding-bottom: 80px;
+    }
+
+    /* ── SIDEBAR / INDEX ── */
+    .sidebar {
+      position: sticky;
+      top: 24px;
+    }
+    .index-card {
+      background: var(--warm-white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 24px var(--shadow);
+    }
+    .index-card h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: var(--teal-dark);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .index-card h2::before {
+      content: '§';
+      font-size: 1.3rem;
+      color: var(--amber);
+    }
+    .index-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .index-list li a {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink-soft);
+      font-size: 0.86rem;
+      font-weight: 500;
+      padding: 7px 10px;
+      border-radius: 10px;
+      transition: background 0.18s, color 0.18s;
+      line-height: 1.4;
+    }
+    .index-list li a .num {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--teal);
+      background: var(--teal-light);
+      border-radius: 50%;
+      width: 20px; height: 20px;
+      display: inline-flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .index-list li a:hover {
+      background: var(--teal-light);
+      color: var(--teal-dark);
+    }
+    .coppa-link a {
+      color: var(--coral) !important;
+    }
+    .coppa-link a .num {
+      background: #fdecea !important;
+      color: var(--coral) !important;
+    }
+    .coppa-link a:hover {
+      background: #fdecea !important;
+      color: var(--coral) !important;
+    }
+    .index-footer {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* ── MAIN CONTENT ── */
+    main { min-width: 0; }
+
+    .alert-banner {
+      background: var(--amber-light);
+      border: 1.5px solid #f5d08a;
+      border-radius: 16px;
+      padding: 18px 22px;
+      margin-bottom: 40px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .alert-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 2px; }
+    .alert-banner p { font-size: 0.92rem; color: #7a5c00; line-height: 1.6; }
+    .alert-banner strong { color: #5c4000; }
+
+    section.policy-section {
+      margin-bottom: 52px;
+      scroll-margin-top: 30px;
+    }
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .section-num {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--teal);
+      background: var(--teal-light);
+      border-radius: 8px;
+      padding: 4px 10px;
+      letter-spacing: 0.5px;
+      flex-shrink: 0;
+    }
+    h2.section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .section-body { color: var(--ink-soft); }
+    .section-body p { margin-bottom: 14px; }
+    .section-body p:last-child { margin-bottom: 0; }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 20px 0;
+    }
+    .info-card {
+      background: var(--warm-white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .info-card .card-icon { font-size: 1.5rem; margin-bottom: 8px; }
+    .info-card h4 {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .info-card p {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.55;
+      margin-bottom: 0 !important;
+    }
+
+    ul.policy-list {
+      list-style: none;
+      padding: 0;
+      margin: 16px 0;
+    }
+    ul.policy-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.93rem;
+      color: var(--ink-soft);
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    ul.policy-list li:last-child { border-bottom: none; }
+    ul.policy-list li::before {
+      content: '✓';
+      color: var(--teal);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    ul.cross-list li::before { content: '✗'; color: var(--coral); }
+
+    /* ── COPPA SECTION ── */
+    .coppa-section {
+      background: linear-gradient(135deg, #fff5f3 0%, #fff0ee 100%);
+      border: 2px solid #f5c5be;
+      border-radius: 24px;
+      padding: 36px;
+      margin-bottom: 52px;
+      scroll-margin-top: 30px;
+      position: relative;
+      overflow: hidden;
+    }
+    .coppa-section::before {
+      content: 'COPPA';
+      position: absolute;
+      top: -12px; right: 20px;
+      font-size: 5rem;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      color: rgba(232, 96, 76, 0.07);
+      letter-spacing: -2px;
+      pointer-events: none;
+    }
+    .coppa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--coral);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      border-radius: 999px;
+      padding: 5px 16px;
+      margin-bottom: 18px;
+    }
+    .coppa-section h2.section-title { color: var(--coral); }
+    .coppa-section .section-body { color: #5c3730; }
+    .coppa-section ul.policy-list li { border-color: #f5c5be; color: #5c3730; }
+    .coppa-section ul.policy-list li::before { color: var(--coral); }
+
+    .highlight-box {
+      background: var(--teal-light);
+      border-left: 4px solid var(--teal);
+      border-radius: 0 12px 12px 0;
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-size: 0.9rem;
+      color: var(--teal-dark);
+    }
+    .highlight-box.coral-box {
+      background: #fdecea;
+      border-left-color: var(--coral);
+      color: #7a2c22;
+    }
+
+    /* ── CONTACT SECTION ── */
+    .contact-card {
+      background: linear-gradient(135deg, var(--teal-dark), var(--teal));
+      border-radius: 24px;
+      padding: 40px;
+      color: #fff;
+      margin-bottom: 52px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .contact-card h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+    }
+    .contact-card p { opacity: 0.85; font-size: 0.93rem; }
+    .contact-methods { display: flex; flex-direction: column; gap: 14px; }
+    .contact-item {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 14px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .contact-item .ci-icon { font-size: 1.2rem; }
+    .contact-item .ci-text { font-size: 0.85rem; opacity: 0.9; }
+    .contact-item .ci-val { font-weight: 600; font-size: 0.9rem; }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 40px 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.7;
+    }
+    footer .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 8px;
+    }
+    footer .footer-logo span { color: var(--amber); }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .policy-section, .coppa-section, .contact-card {
+      animation: fadeUp 0.5s ease both;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+        padding-top: 36px;
+      }
+      .sidebar { position: static; }
+      .info-grid { grid-template-columns: 1fr; }
+      .contact-card { grid-template-columns: 1fr; }
+      header h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header>
+  <div class="logo-wrap">
+    <div class="logo-icon">💳</div>
+    <div class="logo-name">Lo<span>pay</span></div>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">We're committed to protecting your family's data with full transparency and care.</p>
+  <div class="date-badge">Effective Date: March 6, 2026 &nbsp;·&nbsp; Version 2.0</div>
+</header>
+
+<!-- ═══════════ BODY ═══════════ -->
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="index-card">
+      <h2>Table of Contents</h2>
+      <ol class="index-list">
+        <li><a href="#s1"><span class="num">1</span>Introduction</a></li>
+        <li><a href="#s2"><span class="num">2</span>Information We Collect</a></li>
+        <li><a href="#s3"><span class="num">3</span>How We Use Your Data</a></li>
+        <li><a href="#s4"><span class="num">4</span>Payment & Financial Data</a></li>
+        <li><a href="#s5"><span class="num">5</span>Device Data</a></li>
+        <li><a href="#s6"><span class="num">6</span>Data Sharing</a></li>
+        <li><a href="#s7"><span class="num">7</span>Data Retention</a></li>
+        <li><a href="#s8"><span class="num">8</span>Your Rights</a></li>
+        <li><a href="#s9"><span class="num">9</span>Security</a></li>
+        <li class="coppa-link"><a href="#s10"><span class="num">10</span>Children's Privacy (COPPA)</a></li>
+        <li><a href="#s11"><span class="num">11</span>Cookies & Tracking</a></li>
+        <li><a href="#s12"><span class="num">12</span>Policy Updates</a></li>
+        <li><a href="#s13"><span class="num">13</span>Contact Us</a></li>
+      </ol>
+      <div class="index-footer">
+        🔒 Lopay is COPPA-compliant and GDPR-aligned. We never sell your personal data.
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- ALERT BANNER -->
+    <div class="alert-banner">
+      <div class="alert-icon">👨‍👩‍👧</div>
+      <p><strong>Lopay is designed for parents and guardians.</strong> This app helps you manage your child's school fees, tuition, and activity costs through flexible installment payments. Please read this policy carefully — it explains exactly how we handle your family's sensitive data.</p>
+    </div>
+
+    <!-- ── 1. INTRODUCTION ── -->
+    <section class="policy-section" id="s1">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-title">Introduction</h2>
+      </div>
+      <div class="section-body">
+        <p>Welcome to <strong>Lopay</strong> ("we," "our," or "us"). Lopay is a smart and flexible installment payment platform that enables parents and guardians to pay their child's school fees, tuition, and related educational expenses in manageable installments.</p>
+        <p>This Privacy Policy explains what personal information we collect from you ("parent/guardian") and from your child's educational institution, how we use and protect that information, and what choices you have regarding your data. By using the Lopay app or services, you agree to the terms of this Privacy Policy.</p>
+        <p>This policy applies to all Lopay mobile applications, websites, APIs, and related services. If you do not agree with this policy, please discontinue use of our services immediately.</p>
+      </div>
+    </section>
+
+    <!-- ── 2. INFORMATION WE COLLECT ── -->
+    <section class="policy-section" id="s2">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Information We Collect</h2>
+      </div>
+      <div class="section-body">
+        <p>We collect only the data necessary to provide our installment payment services. Below is a breakdown of what we collect and why:</p>
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="card-icon">👤</div>
+            <h4>Account Information</h4>
+            <p>Full name, email address, phone number, and profile photo (optional) of the parent/guardian account holder.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-icon">💳</div>
+            <h4>Payment Information</h4>
+            <p>Bank account details, card numbers (tokenized), billing address, and transaction history.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-icon">🏫</div>
+            <h4>Child & School Data</h4>
+            <p>Child's name, school name, grade level, student ID, and fee schedule — to configure your installment plan.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-icon">📍</div>
+            <h4>Location & Device</h4>
+            <p>General location (country/region) for regulatory compliance, and device identifiers for security verification.</p>
+          </div>
+        </div>
+        <p>We do <strong>not</strong> collect biometric data, precise GPS location, or access your camera or microphone beyond what you explicitly grant for identity verification.</p>
+      </div>
+    </section>
+
+    <!-- ── 3. HOW WE USE YOUR DATA ── -->
+    <section class="policy-section" id="s3">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-title">How We Use Your Data</h2>
+      </div>
+      <div class="section-body">
+        <p>We use the information we collect for specific, legitimate purposes:</p>
+        <ul class="policy-list">
+          <li>To process and schedule your installment payments to educational institutions on your behalf</li>
+          <li>To verify your identity and prevent fraudulent transactions</li>
+          <li>To send payment reminders, receipts, and account notifications</li>
+          <li>To calculate installment plans, interest (if applicable), and payment schedules</li>
+          <li>To provide customer support and resolve disputes</li>
+          <li>To comply with applicable financial regulations and anti-money-laundering (AML) requirements</li>
+          <li>To improve our app features and user experience through anonymized analytics</li>
+          <li>To detect, investigate, and prevent security incidents</li>
+        </ul>
+        <div class="highlight-box">
+          <strong>Plain language promise:</strong> We use your data to make Lopay work for your family — nothing more. We will never use your child's information for advertising, profiling, or any commercial purpose unrelated to your payments.
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 4. PAYMENT & FINANCIAL DATA ── -->
+    <section class="policy-section" id="s4">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Payment & Financial Data</h2>
+      </div>
+      <div class="section-body">
+        <p>Because Lopay processes financial transactions, we handle sensitive payment information with the highest level of care:</p>
+        <ul class="policy-list">
+          <li>All card numbers are tokenized using industry-standard PCI-DSS Level 1 compliant processors — we never store your raw card numbers on our servers</li>
+          <li>Bank account information is encrypted using AES-256 encryption at rest and TLS 1.3 in transit</li>
+          <li>Payment history is retained for a minimum of 7 years for tax and regulatory compliance</li>
+          <li>Transaction data is processed through licensed and regulated payment gateways</li>
+          <li>You may request a complete export of your payment history at any time from your account settings</li>
+        </ul>
+        <p>If you connect your bank account, we use a regulated open-banking or ACH integration and do not have ongoing access to your full account unless you authorize a specific transaction.</p>
+      </div>
+    </section>
+
+    <!-- ── 5. DEVICE DATA ── -->
+    <section class="policy-section" id="s5">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2 class="section-title">Device Data We Access</h2>
+      </div>
+      <div class="section-body">
+        <p>Lopay accesses certain device-level information to provide a secure and functional experience. Here is exactly what we access and what we do not:</p>
+        <ul class="policy-list">
+          <li><strong>Device ID & Model</strong> — Used for fraud prevention and session management</li>
+          <li><strong>Operating System & Version</strong> — To ensure compatibility and security patch compliance</li>
+          <li><strong>Network Type</strong> (Wi-Fi / cellular) — To optimize payment processing reliability</li>
+          <li><strong>Push Notification Token</strong> — To deliver payment alerts and reminders (opt-in)</li>
+          <li><strong>Biometric Hardware Presence</strong> — To offer Face ID / fingerprint login as an option; we never store biometric data</li>
+        </ul>
+        <ul class="policy-list cross-list">
+          <li>We do <strong>NOT</strong> access your contacts, photos, or media files</li>
+          <li>We do <strong>NOT</strong> access your microphone or camera (except during optional KYC identity verification)</li>
+          <li>We do <strong>NOT</strong> track your precise GPS location</li>
+          <li>We do <strong>NOT</strong> read your SMS or call history</li>
+          <li>We do <strong>NOT</strong> access any other apps installed on your device</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ── 6. DATA SHARING ── -->
+    <section class="policy-section" id="s6">
+      <div class="section-header">
+        <span class="section-num">06</span>
+        <h2 class="section-title">Data Sharing & Third Parties</h2>
+      </div>
+      <div class="section-body">
+        <p>We share your information only when necessary, and only with trusted partners who are contractually obligated to protect it:</p>
+        <ul class="policy-list">
+          <li><strong>Educational Institutions</strong> — We share relevant payment confirmations and your child's enrollment data with the school you are paying. We share only what the school needs to apply your payment correctly.</li>
+          <li><strong>Payment Processors</strong> — Licensed third-party processors (e.g., Stripe, Flutterwave, or similar) receive your payment data to execute transactions.</li>
+          <li><strong>Identity Verification Providers</strong> — KYC/AML service providers to verify your identity as required by financial regulations.</li>
+          <li><strong>Cloud Infrastructure</strong> — Secure cloud hosting providers (under strict data processing agreements) store encrypted data.</li>
+          <li><strong>Legal Authorities</strong> — We may disclose data if required by law, court order, or to prevent harm.</li>
+        </ul>
+        <p style="font-weight:600; color: var(--teal-dark);">We do not sell, rent, or trade your personal data — or your child's data — to any third party for marketing, advertising, or any commercial purpose.</p>
+      </div>
+    </section>
+
+    <!-- ── 7. DATA RETENTION ── -->
+    <section class="policy-section" id="s7">
+      <div class="section-header">
+        <span class="section-num">07</span>
+        <h2 class="section-title">Data Retention</h2>
+      </div>
+      <div class="section-body">
+        <p>We retain your data only as long as necessary for the purposes described in this policy:</p>
+        <ul class="policy-list">
+          <li><strong>Account data</strong> — Retained while your account is active and for 90 days after deletion request</li>
+          <li><strong>Payment & transaction records</strong> — Retained for 7 years (financial/tax compliance)</li>
+          <li><strong>Child enrollment data</strong> — Deleted within 30 days of account closure or upon your request</li>
+          <li><strong>Device identifiers</strong> — Purged within 30 days of app uninstall or account deletion</li>
+          <li><strong>KYC documents</strong> — Retained per regulatory requirements (typically 5 years), then permanently deleted</li>
+          <li><strong>Usage analytics</strong> — Aggregated, anonymized, and retained indefinitely (not linked to your identity)</li>
+        </ul>
+        <p>To request deletion of your data, contact us at <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="cbbbb9a2bdaaa8b28ba7a4bbaab2e5aabbbb">[email&#160;protected]</a></strong> or use the in-app "Delete My Data" option in Settings.</p>
+      </div>
+    </section>
+
+    <!-- ── 8. YOUR RIGHTS ── -->
+    <section class="policy-section" id="s8">
+      <div class="section-header">
+        <span class="section-num">08</span>
+        <h2 class="section-title">Your Rights</h2>
+      </div>
+      <div class="section-body">
+        <p>Depending on your location, you have specific rights over your personal data. We honor these rights for all users:</p>
+        <ul class="policy-list">
+          <li><strong>Right to Access</strong> — Request a copy of all personal data we hold about you</li>
+          <li><strong>Right to Correction</strong> — Update inaccurate or incomplete information</li>
+          <li><strong>Right to Deletion</strong> — Request erasure of your data (subject to legal retention obligations)</li>
+          <li><strong>Right to Portability</strong> — Receive your data in a machine-readable format (CSV, JSON)</li>
+          <li><strong>Right to Object</strong> — Object to specific data processing activities</li>
+          <li><strong>Right to Restrict Processing</strong> — Limit how we use your data in certain circumstances</li>
+          <li><strong>Right to Withdraw Consent</strong> — Withdraw consent for optional data processing at any time</li>
+        </ul>
+        <p>To exercise any of these rights, contact <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="2252504b5443415b624e4d52435b0c435252">[email&#160;protected]</a></strong>. We will respond within 30 days.</p>
+      </div>
+    </section>
+
+    <!-- ── 9. SECURITY ── -->
+    <section class="policy-section" id="s9">
+      <div class="section-header">
+        <span class="section-num">09</span>
+        <h2 class="section-title">Security Measures</h2>
+      </div>
+      <div class="section-body">
+        <p>Protecting your family's financial data is our highest technical priority. We implement multiple layers of security:</p>
+        <ul class="policy-list">
+          <li>AES-256 encryption for all data at rest; TLS 1.3 for all data in transit</li>
+          <li>Multi-factor authentication (MFA) available and recommended for all accounts</li>
+          <li>PCI-DSS Level 1 compliant payment infrastructure — the highest standard in the industry</li>
+          <li>Regular third-party security audits and penetration testing</li>
+          <li>Real-time fraud monitoring and anomaly detection on all transactions</li>
+          <li>Automatic session timeouts after periods of inactivity</li>
+          <li>Role-based access control — only employees who need your data to serve you can access it</li>
+        </ul>
+        <p>In the unlikely event of a data breach that affects your personal data, we will notify you within 72 hours as required by applicable law.</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- ── 10. COPPA — CHILDREN'S PRIVACY ── -->
+    <!-- ══════════════════════════════════════════════ -->
+    <section class="coppa-section" id="s10">
+      <div class="coppa-badge">🧒 COPPA Compliance — Children Under 13</div>
+      <div class="section-header" style="margin-bottom:16px;">
+        <h2 class="section-title" style="color: var(--coral); font-family:'Playfair Display',serif; font-size:1.5rem; font-weight:700;">Children's Privacy (Under Age 13)</h2>
+      </div>
+      <div class="section-body">
+        <p>Lopay is an app designed for <strong>parents and guardians</strong> — not for children to use directly. However, because our service involves data about children (names, grade levels, student IDs), we comply fully with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> and similar international children's privacy laws.</p>
+
+        <div class="highlight-box coral-box">
+          <strong>Important:</strong> Lopay does not knowingly allow children under 13 to create accounts or directly use the Lopay app. All accounts must be created and managed by a parent or legal guardian aged 18 or older.
+        </div>
+
+        <p><strong>What child-related data we collect:</strong></p>
+        <ul class="policy-list">
+          <li>Child's first name and last name (to identify payment recipient)</li>
+          <li>Child's school name, grade level, and student/admission ID</li>
+          <li>Fee schedule and academic term information</li>
+          <li>Payment confirmation records tied to the child's enrollment</li>
+        </ul>
+
+        <p style="margin-top:14px;"><strong>How we use child-related data:</strong></p>
+        <ul class="policy-list">
+          <li>Solely to route your installment payments to the correct school account and apply them to your child's fee balance</li>
+          <li>To generate payment receipts and records for your own use</li>
+          <li>To confirm enrollment status when required by the school</li>
+        </ul>
+
+        <p style="margin-top:14px;"><strong>What we NEVER do with child data:</strong></p>
+        <ul class="policy-list cross-list">
+          <li>We never use a child's name, image, or any information to target advertising</li>
+          <li>We never share a child's data with third parties for commercial purposes</li>
+          <li>We never build behavioral profiles or track children's activities</li>
+          <li>We never retain a child's data longer than necessary for payment processing and legal compliance</li>
+          <li>We never allow children under 13 to interact directly with our platform</li>
+        </ul>
+
+        <p style="margin-top:14px;"><strong>Parental Rights & Controls:</strong></p>
+        <ul class="policy-list">
+          <li><strong>Right to review</strong> — Parents may request to review all data we hold relating to their child at any time by contacting <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b8c8cad1ced9dbc1f8d4d7c8d9c196d9c8c8">[email&#160;protected]</a></li>
+          <li><strong>Right to delete</strong> — Parents may request the deletion of their child's data. We will comply within 15 business days, subject to legal retention requirements</li>
+          <li><strong>Right to refuse further collection</strong> — Parents may close their account and request cessation of all data processing related to their child</li>
+          <li><strong>Right to correct</strong> — If any child-related data is inaccurate, parents may update it directly in the app or by contacting support</li>
+        </ul>
+
+        <div class="highlight-box coral-box" style="margin-top:20px;">
+          <strong>Report a concern:</strong> If you believe a child under 13 has accessed Lopay without parental consent, or if you have any concern about child data, please contact our Child Privacy Officer immediately at <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="52313d222233123e3d22332b7c332222">[email&#160;protected]</a></strong> or call our helpline at +1 (800) LO-PRIVACY. We will investigate and take appropriate action within 48 hours.
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 11. COOKIES & TRACKING ── -->
+    <section class="policy-section" id="s11">
+      <div class="section-header">
+        <span class="section-num">11</span>
+        <h2 class="section-title">Cookies & Tracking</h2>
+      </div>
+      <div class="section-body">
+        <p>The Lopay app and website use limited tracking technologies:</p>
+        <ul class="policy-list">
+          <li><strong>Essential Cookies</strong> — Required for login sessions and security; cannot be disabled</li>
+          <li><strong>Functional Cookies</strong> — Remember your preferences (language, currency); optional</li>
+          <li><strong>Analytics (Anonymized)</strong> — Aggregate, non-identifiable usage data to improve the app; can be opted out in Settings</li>
+        </ul>
+        <ul class="policy-list cross-list">
+          <li>We do <strong>NOT</strong> use advertising or third-party tracking cookies</li>
+          <li>We do <strong>NOT</strong> participate in cross-site ad networks or interest-based advertising</li>
+          <li>We do <strong>NOT</strong> use tracking pixels from social media platforms</li>
+        </ul>
+        <p>You can manage cookie preferences in your browser settings or via our in-app Privacy Settings panel.</p>
+      </div>
+    </section>
+
+    <!-- ── 12. POLICY UPDATES ── -->
+    <section class="policy-section" id="s12">
+      <div class="section-header">
+        <span class="section-num">12</span>
+        <h2 class="section-title">Policy Updates</h2>
+      </div>
+      <div class="section-body">
+        <p>We may update this Privacy Policy from time to time to reflect changes in our practices, legal requirements, or new features. When we do:</p>
+        <ul class="policy-list">
+          <li>We will update the "Effective Date" at the top of this page</li>
+          <li>For material changes, we will notify you via in-app notification and email at least 14 days before the changes take effect</li>
+          <li>Changes affecting the collection or use of children's data will always require fresh parental consent</li>
+          <li>Your continued use of Lopay after the effective date constitutes acceptance of the updated policy</li>
+        </ul>
+        <p>We encourage you to review this policy periodically. Previous versions are available upon request.</p>
+      </div>
+    </section>
+
+    <!-- ── 13. CONTACT ── -->
+    <div class="contact-card" id="s13">
+      <div>
+        <h2>Contact Us</h2>
+        <p>Questions about your privacy, data rights, or this policy? Our dedicated Privacy Team is here to help parents and guardians like you.</p>
+      </div>
+      <div class="contact-methods">
+        <div class="contact-item">
+          <div class="ci-icon">📧</div>
+          <div>
+            <div class="ci-text">General Privacy Inquiries</div>
+            <div class="ci-val"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e292908b9483819ba28e8d92839bcc839292">[email&#160;protected]</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">🧒</div>
+          <div>
+            <div class="ci-text">Child Privacy / COPPA Officer</div>
+            <div class="ci-val"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="6c0f031c1c0d2c00031c0d15420d1c1c">[email&#160;protected]</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class
